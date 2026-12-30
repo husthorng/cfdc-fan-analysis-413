@@ -3360,6 +3360,7 @@ function renderKpis(result) {
   $('kpis').innerHTML = [
     kpi('風量 Q', fmt(d.Q, 1), 'CMM', `${fmt(d.Qm3s, 3)} m³/s`),
     kpi('靜壓 Ps', fmt(d.PsPa, 0), 'Pa', `${fmt(d.Ps, 1)} mmAq（設計 Ha = ${fmt(currentInput.Ha * MMAQ_TO_PA, 0)} Pa）`),
+    kpi('轉速 N（目前參數）', fmt(currentInput.nrpm, 0), 'rpm', ''),
     kpi('全壓 Pt', fmt(d.PtPa, 0), 'Pa', `${fmt(d.Pt, 1)} mmAq`),
     kpi('全效率 Efft', fmt(d.Efft, 1), '%', `靜壓效率 ${fmt(d.Effs, 1)} %`),
     kpi('軸功率', fmt(d.powerKW, 3), 'kW', `${fmt(d.powerHP, 2)} hp`),
